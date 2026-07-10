@@ -4,6 +4,10 @@ A lazy Maine Coon that lives on your Windows desktop.
 
 [![Support on Ko-fi](https://img.shields.io/badge/Support-Ko--fi-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/lokot667)
 
+<p align="center">
+  <img src="media/meowtop-purr.gif" width="300" alt="MeowTop — a lazy Maine Coon desktop pet">
+</p>
+
 MeowTop is a tiny desktop companion: a semi-transparent cat that sits on top of your
 windows, watches your cursor, stretches, dozes off and purrs — then gets out of your way.
 She is lazy by nature. She keeps her distance, gets up reluctantly, and falls asleep when
